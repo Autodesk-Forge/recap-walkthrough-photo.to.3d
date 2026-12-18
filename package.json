@@ -18,7 +18,7 @@
   "author": "Autodesk (www.autodesk.com)",
   "license": "MIT",
   "dependencies": {
-    "axios": "^0.33.0",
+    "axios": "^0.36.0",
     "body-parser": "^1.18.3",
     "express": "^4.16.3"
   },
